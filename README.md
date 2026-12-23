@@ -6,6 +6,12 @@ A demo login page for the **Arceus app**. The sign-up form sits beside **Arceus*
 
 The page is a front-end demo only: submitting the form validates the fields in the browser and shows a success state. No account is created and no data leaves the browser.
 
+## Live demo
+
+**[https://aadiverse07.github.io/Arceus-Login-demo/](https://aadiverse07.github.io/Arceus-Login-demo/)**
+
+Hosted with GitHub Pages from the `gh-pages` branch (production build of `main`).
+
 ## Preview
 
 ### Desktop
